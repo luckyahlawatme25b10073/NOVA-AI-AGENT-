@@ -1,0 +1,441 @@
+{
+  "tools": [
+    {
+      "name": "tavily_web_search",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "tavily_web_search"
+    },
+    {
+      "name": "read_url_content",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "read_url_content"
+    },
+    {
+      "name": "gmail_read_emails",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_read_emails"
+    },
+    {
+      "name": "gmail_draft_email",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_draft_email"
+    },
+    {
+      "name": "gmail_send_email",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_send_email"
+    },
+    {
+      "name": "gmail_mark_as_read",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_mark_as_read"
+    },
+    {
+      "name": "gmail_archive_email",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_archive_email"
+    },
+    {
+      "name": "gmail_apply_label",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_apply_label"
+    },
+    {
+      "name": "gmail_create_label",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_create_label"
+    },
+    {
+      "name": "gmail_get_thread",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_get_thread"
+    },
+    {
+      "name": "gmail_list_labels",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "gmail_list_labels"
+    },
+    {
+      "name": "outlook_read_emails",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_read_emails"
+    },
+    {
+      "name": "outlook_search_emails",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_search_emails"
+    },
+    {
+      "name": "outlook_get_email",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_get_email"
+    },
+    {
+      "name": "outlook_create_draft",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_create_draft"
+    },
+    {
+      "name": "outlook_send_email",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_send_email"
+    },
+    {
+      "name": "outlook_calendar_list_events_for_date",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_calendar_list_events_for_date"
+    },
+    {
+      "name": "outlook_calendar_get_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_calendar_get_event"
+    },
+    {
+      "name": "outlook_calendar_create_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_calendar_create_event"
+    },
+    {
+      "name": "outlook_calendar_update_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_calendar_update_event"
+    },
+    {
+      "name": "outlook_calendar_delete_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_calendar_delete_event"
+    },
+    {
+      "name": "outlook_mark_as_read",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_mark_as_read"
+    },
+    {
+      "name": "outlook_reply_to_email",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "outlook_reply_to_email"
+    },
+    {
+      "name": "google_calendar_list_events_for_date",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_calendar_list_events_for_date"
+    },
+    {
+      "name": "google_calendar_get_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_calendar_get_event"
+    },
+    {
+      "name": "google_calendar_create_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_calendar_create_event"
+    },
+    {
+      "name": "google_calendar_update_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_calendar_update_event"
+    },
+    {
+      "name": "google_calendar_delete_event",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_calendar_delete_event"
+    },
+    {
+      "name": "google_docs_create_document",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_docs_create_document"
+    },
+    {
+      "name": "google_docs_read_document",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_docs_read_document"
+    },
+    {
+      "name": "google_docs_append_text",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_docs_append_text"
+    },
+    {
+      "name": "google_docs_replace_text",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_docs_replace_text"
+    },
+    {
+      "name": "google_sheets_create_spreadsheet",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_sheets_create_spreadsheet"
+    },
+    {
+      "name": "google_sheets_read_range",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_sheets_read_range"
+    },
+    {
+      "name": "google_sheets_write_range",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_sheets_write_range"
+    },
+    {
+      "name": "google_sheets_append_rows",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_sheets_append_rows"
+    },
+    {
+      "name": "google_sheets_clear_range",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_sheets_clear_range"
+    },
+    {
+      "name": "google_sheets_get_spreadsheet",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "google_sheets_get_spreadsheet"
+    },
+    {
+      "name": "slack_read_channel_history",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "slack_read_channel_history"
+    },
+    {
+      "name": "slack_read_thread_messages",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "slack_read_thread_messages"
+    },
+    {
+      "name": "slack_reply_to_message",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "slack_reply_to_message"
+    },
+    {
+      "name": "slack_send_channel_message",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "slack_send_channel_message"
+    },
+    {
+      "name": "slack_write_private_message",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "slack_write_private_message"
+    },
+    {
+      "name": "github_search_code",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_search_code"
+    },
+    {
+      "name": "github_get_repo",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_get_repo"
+    },
+    {
+      "name": "github_list_directory",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_list_directory"
+    },
+    {
+      "name": "github_get_file",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_get_file"
+    },
+    {
+      "name": "github_update_file",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_update_file"
+    },
+    {
+      "name": "github_create_issue",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_create_issue"
+    },
+    {
+      "name": "github_update_issue",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_update_issue"
+    },
+    {
+      "name": "github_comment_issue",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_comment_issue"
+    },
+    {
+      "name": "github_list_issues",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_list_issues"
+    },
+    {
+      "name": "github_list_pull_requests",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_list_pull_requests"
+    },
+    {
+      "name": "github_search_pull_requests",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_search_pull_requests"
+    },
+    {
+      "name": "github_search_issues",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_search_issues"
+    },
+    {
+      "name": "github_get_pull_request",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_get_pull_request"
+    },
+    {
+      "name": "github_create_pull_request",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_create_pull_request"
+    },
+    {
+      "name": "github_merge_pull_request",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_merge_pull_request"
+    },
+    {
+      "name": "github_close_pull_request",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_close_pull_request"
+    },
+    {
+      "name": "github_comment_pull_request",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "github_comment_pull_request"
+    },
+    {
+      "name": "linear_list_issues",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "linear_list_issues"
+    },
+    {
+      "name": "linear_create_issue",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "linear_create_issue"
+    },
+    {
+      "name": "linear_update_issue",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "linear_update_issue"
+    },
+    {
+      "name": "linear_comment_issue",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "linear_comment_issue"
+    },
+    {
+      "name": "linear_get_issue",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "linear_get_issue"
+    },
+    {
+      "name": "linear_get_issue_comments",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "linear_get_issue_comments"
+    },
+    {
+      "name": "linear_list_teams",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "linear_list_teams"
+    },
+    {
+      "name": "salesforce_query",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "salesforce_query"
+    },
+    {
+      "name": "bigquery_execute_query",
+      "mcp_server_url": "https://tools.langchain.com",
+      "mcp_server_name": "Fleet",
+      "display_name": "bigquery_execute_query"
+    }
+  ],
+  "interrupt_config": {
+    "https://tools.langchain.com::gmail_send_email::Fleet": true,
+    "https://tools.langchain.com::outlook_send_email::Fleet": true,
+    "https://tools.langchain.com::outlook_calendar_create_event::Fleet": true,
+    "https://tools.langchain.com::outlook_calendar_update_event::Fleet": true,
+    "https://tools.langchain.com::outlook_calendar_delete_event::Fleet": true,
+    "https://tools.langchain.com::google_calendar_create_event::Fleet": true,
+    "https://tools.langchain.com::google_calendar_update_event::Fleet": true,
+    "https://tools.langchain.com::google_calendar_delete_event::Fleet": true,
+    "https://tools.langchain.com::google_sheets_clear_range::Fleet": true,
+    "https://tools.langchain.com::slack_send_channel_message::Fleet": true,
+    "https://tools.langchain.com::github_update_file::Fleet": true,
+    "https://tools.langchain.com::github_create_issue::Fleet": true,
+    "https://tools.langchain.com::github_update_issue::Fleet": true,
+    "https://tools.langchain.com::github_comment_issue::Fleet": true,
+    "https://tools.langchain.com::github_create_pull_request::Fleet": true,
+    "https://tools.langchain.com::github_merge_pull_request::Fleet": true,
+    "https://tools.langchain.com::github_close_pull_request::Fleet": true,
+    "https://tools.langchain.com::github_comment_pull_request::Fleet": true,
+    "https://tools.langchain.com::linear_create_issue::Fleet": true,
+    "https://tools.langchain.com::linear_update_issue::Fleet": true,
+    "https://tools.langchain.com::linear_comment_issue::Fleet": true
+  }
+}

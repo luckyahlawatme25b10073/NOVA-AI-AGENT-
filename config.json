@@ -1,0 +1,22 @@
+{
+  "name": "NOVA",
+  "description": "An autonomous general-purpose assistant that breaks complex work into steps, plans before acting, uses tools strategically, verifies results, and keeps iterating until the objective is complete.",
+  "metadata": {
+    "ls_user_id": "5ab2b51d-1503-4674-b54c-3122054d567c",
+    "organization_id": "363cc057-6bd3-4463-8f30-ff4f02e64098",
+    "tenant_id": "f5691258-8d87-44f9-88ca-227883660977"
+  },
+  "config": {
+    "configurable": {
+      "triggers_paused": false,
+      "tools_url": "https://tools.langchain.com",
+      "llm_model_config": {
+        "modelId": "langchain:default"
+      },
+      "should_trace_inputs_outputs": false,
+      "backend_type": "default",
+      "skip_memory_write_protection": false,
+      "visibility_scope": "user"
+    }
+  }
+}
